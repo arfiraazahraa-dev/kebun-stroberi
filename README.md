@@ -69,7 +69,7 @@ Kode juga masih memuat fungsi Genetic Algorithm serta Greedy/BFS dari versi awal
 
 ## Bantuan AI
 
-Asisten AI Claude (Anthropic) digunakan untuk ide tema, penulisan kode, pengujian, serta draf laporan dan README.
+Proyek ini dikembangkan dengan bantuan asisten AI sebagai alat bantu diskusi, referensi penulisan kode, debugging, serta penyuntingan bahasa pada dokumentasi dan laporan. Seluruh perancangan sistem, pengujian, dan analisis hasil tetap divalidasi oleh penulis.
 
 ## Video demo
 
